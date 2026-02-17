@@ -1,0 +1,27 @@
+[
+    {
+        "input": "to be or",
+        "output": "in",
+        "time": "2026-02-13 09:21:14"
+    },
+    {
+        "input": "to be or",
+        "output": "in",
+        "time": "2026-02-13 09:21:16"
+    },
+    {
+        "input": "state bank of",
+        "output": "pakistan",
+        "time": "2026-02-13 09:21:33"
+    },
+    {
+        "input": "pakistan currency is",
+        "output": "the",
+        "time": "2026-02-13 09:25:13"
+    },
+    {
+        "input": "ruppee is",
+        "output": "the",
+        "time": "2026-02-13 09:25:49"
+    }
+]
